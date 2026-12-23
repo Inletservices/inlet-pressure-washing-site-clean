@@ -1,0 +1,7 @@
+# Redirect legacy Cloudflare Pages service URLs to their live equivalents.
+/pages/services/kitchen-exhaust-hood-cleaning https://inletcarpetcare.com/pressurewashing/services/kitchen-exhaust-hood-cleaning/ 301
+/pages/services/kitchen-exhaust-hood-cleaning.html https://inletcarpetcare.com/pressurewashing/services/kitchen-exhaust-hood-cleaning/ 301
+/pages/services/kitchen-exhaust-hood-cleaning/ https://inletcarpetcare.com/pressurewashing/services/kitchen-exhaust-hood-cleaning/ 301
+/pages/services/commercial-pressure-washing https://inletcarpetcare.com/pressurewashing/services/commercial-pressure-washing/ 301
+/pages/services/commercial-pressure-washing.html https://inletcarpetcare.com/pressurewashing/services/commercial-pressure-washing/ 301
+/pages/services/commercial-pressure-washing/ https://inletcarpetcare.com/pressurewashing/services/commercial-pressure-washing/ 301
